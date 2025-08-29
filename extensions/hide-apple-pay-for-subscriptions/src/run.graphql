@@ -1,0 +1,21 @@
+query CartPaymentMethodsTransformRunInput {
+  cart {
+    lines {
+      sellingPlanAllocation {
+        sellingPlan {
+          id
+        }
+      }
+    }
+    buyerIdentity {
+      customer {
+        email
+      }
+    }
+  }
+  paymentMethods {
+    id
+    name
+    placements
+  }
+}
